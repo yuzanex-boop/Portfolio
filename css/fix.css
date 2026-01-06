@@ -1,0 +1,21 @@
+/* EMERGENCY FIX FOR PROFILE IMAGE */
+.hero-image img,
+.about-image img,
+.profile-img,
+img[src*="profile.jpg"] {
+    width: 300px !important;
+    height: 300px !important;
+    max-width: 400px !important;
+    max-height: 400px !important;
+    min-width: 280px !important;
+    min-height: 280px !important;
+    border-radius: 50% !important;
+    object-fit: cover !important;
+    border: 3px solid white !important;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15) !important;
+    display: block !important;
+    margin: 0 auto !important;
+    
+    margin-top: 20px; /* Adjust this value to move image down */
+    object-position: center 30%; /* This moves the visible area down */
+}
